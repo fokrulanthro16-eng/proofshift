@@ -1,0 +1,34 @@
+{
+  "name": "proofshift",
+  "version": "1.0.0",
+  "description": "Crash-durable overnight multi-agent engineering crew for mutation-tested coverage hardening.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "verify-log": "tsx src/cli/verifyLog.ts"
+  },
+  "keywords": [
+    "omega",
+    "sonarqube",
+    "tirion",
+    "mutation-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@vitest/coverage-v8": "^5.1.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

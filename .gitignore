@@ -1,0 +1,15 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+
+# Target repository & runtime proof artifacts
+target-repo/
+target-repo/node_modules/
+runs/
+*.log
