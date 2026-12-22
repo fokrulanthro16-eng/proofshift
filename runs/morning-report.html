@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProofShift Morning Report — ps-19b9ef78</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --surface: #121826;
+    --surface-alt: #182032;
+    --border: #253047;
+    --text: #e6edf7;
+    --muted: #93a3bc;
+    --accent: #38bdf8;
+    --pass: #22c55e;
+    --warn: #f59e0b;
+    --fail: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 28px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+  }
+  .container { max-width: 1240px; margin: 0 auto; }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  h1 { margin: 0; font-size: 1.65rem; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+  .kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+  }
+  .kpi-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+  .kpi-value { font-size: 1.45rem; font-weight: 700; margin-top: 6px; color: var(--text); }
+  .kpi-sub { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 22px;
+  }
+  h2 { margin: 0 0 14px 0; font-size: 1.1rem; color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; }
+  tr:last-child td { border-bottom: none; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: var(--surface-alt);
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 0.84em;
+  }
+  .mono-small { font-family: ui-monospace, Consolas, monospace; font-size: 0.8rem; color: var(--muted); }
+  .pill {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+  }
+  .pill-pass { background: rgba(34, 197, 94, 0.16); color: var(--pass); border: 1px solid rgba(34, 197, 94, 0.35); }
+  .pill-warn { background: rgba(245, 158, 11, 0.16); color: var(--warn); border: 1px solid rgba(245, 158, 11, 0.35); }
+  .pill-fail { background: rgba(239, 68, 68, 0.16); color: var(--fail); border: 1px solid rgba(239, 68, 68, 0.35); }
+  .copy-wrap { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .copy-btn {
+    background: var(--surface-alt);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 0.76rem;
+    cursor: pointer;
+  }
+  .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .timeline li { display: flex; gap: 12px; align-items: flex-start; }
+  .timeline-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-top: 7px; flex-shrink: 0; }
+  .hotspots { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .muted { color: var(--muted); font-size: 0.85rem; }
+  .empty { color: var(--muted); text-align: center; padding: 14px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div>
+      <h1>ProofShift Morning Report</h1>
+      <div class="subtitle">Run <code>ps-19b9ef78</code> &middot; Target <code>C:\Users\Intelliyash\.gemini\antigravity\scratch\proofshift\target-repo</code></div>
+    </div>
+    <div>
+      <span class="pill pill-pass">SHA-256 Chain Verified (105 entries)</span>
+    </div>
+  </header>
+
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">SonarQube Quality Gate</div>
+      <div class="kpi-value"><span class="pill pill-pass">OK</span></div>
+      <div class="kpi-sub">Target repo gate posture</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Coverage Delta</div>
+      <div class="kpi-value">96.3% &rarr; 96.3%</div>
+      <div class="kpi-sub">+0.00% net change</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Mutation Kill Rate</div>
+      <div class="kpi-value">100.0%</div>
+      <div class="kpi-sub">3 of 3 mutants killed</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Weak AI Tests Rejected</div>
+      <div class="kpi-value">0</div>
+      <div class="kpi-sub">Never committed to branches</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Unattended Runtime</div>
+      <div class="kpi-value">6h 30m 2s</div>
+      <div class="kpi-sub">Local Ollama ($0.00 API cost)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Crash Recoveries</div>
+      <div class="kpi-value">0</div>
+      <div class="kpi-sub">Zero duplicate file work</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Ready-to-Merge Branches (1)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Branch</th>
+          <th>Target File</th>
+          <th>Tests Added</th>
+          <th>Mutants Killed</th>
+          <th>Exact Mutant Caught</th>
+          <th>Diff Stats</th>
+          <th>Merge Command</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+    <td><code>proofshift/harden-is</code></td>
+    <td><code>src/is.ts</code></td>
+    <td>1</td>
+    <td><span class="pill pill-pass">3/3</span></td>
+    <td class="mono-small">line 2: === -&gt; !== (typeof payload === &#39;undefined&#39;; -&gt; typeof payload !== &#39;undefined&#39;;)</td>
+    <td class="mono-small">1 file changed, 80 insertions(+)</td>
+    <td><div class="copy-wrap"><code>git merge proofshift/harden-is</code><button class="copy-btn" type="button" data-copy="git merge proofshift/harden-is">Copy</button></div></td>
+  </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Safely Rejected / Needs Human Review (4)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Target File</th>
+          <th>Outcome</th>
+          <th>Mutants Killed</th>
+          <th>Exact Reason</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+    <td><code>src/plainer.ts</code></td>
+    <td><span class="pill pill-warn">SKIPPED_COMPILE_FAIL</span></td>
+    <td>0/0</td>
+    <td>SKIPPED_COMPILE_FAIL after 3 attempts: Passed=5, Failed=1
+FAIL &quot; applyValueAnnotations throws error on error&quot;: expected [Function] to throw an error</td>
+  </tr>
+<tr>
+    <td><code>src/transformer.ts</code></td>
+    <td><span class="pill pill-warn">SKIPPED_COMPILE_FAIL</span></td>
+    <td>0/0</td>
+    <td>SKIPPED_COMPILE_FAIL after 3 attempts: Passed=0, Failed=5
+FAIL &quot; transformValue should transform a registered class&quot;: Cannot read properties of undefined (reading &#39;size&#39;)
+FAIL &quot; transformValue should transform a bigint&quot;: Cannot read properties of undefined (reading &#39;size&#39;)
+FAIL </td>
+  </tr>
+<tr>
+    <td><code>src/util.ts</code></td>
+    <td><span class="pill pill-warn">SKIPPED_COMPILE_FAIL</span></td>
+    <td>0/0</td>
+    <td>SKIPPED_COMPILE_FAIL after 3 attempts: Passed=11, Failed=1
+FAIL &quot; copy should shallow copy an object&quot;: expected false to be true // Object.is equality</td>
+  </tr>
+<tr>
+    <td><code>src/accessDeep.ts</code></td>
+    <td><span class="pill pill-warn">SKIPPED_COMPILE_FAIL</span></td>
+    <td>0/0</td>
+    <td>SKIPPED_COMPILE_FAIL after 3 attempts: Passed=1, Failed=5
+FAIL &quot; getDeep retrieves value from nested Map&quot;: expected Map{} to be &#39;value&#39; // Object.is equality
+FAIL &quot; walkDeep returns parent and remaining path from nested Map&quot;: expected Map{} to be &#39;value&#39; // Object.is equality
+FA</td>
+  </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Pull-the-Plug Kill &amp; Resume Recovery Proof</h2>
+    <ul class="timeline">
+      <li class="empty">No process interruptions occurred during this run.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>SonarQube Security Hotspots</h2>
+    <ul class="hotspots">
+      <li class="empty">0 unresolved security hotspots flagged.</li>
+    </ul>
+  </section>
+</div>
+<script>
+document.querySelectorAll('.copy-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var cmd = btn.getAttribute('data-copy') || '';
+    if (navigator.clipboard && cmd) {
+      navigator.clipboard.writeText(cmd);
+      btn.textContent = 'Copied';
+      setTimeout(function () { btn.textContent = 'Copy'; }, 1400);
+    }
+  });
+});
+</script>
+</body>
+</html>

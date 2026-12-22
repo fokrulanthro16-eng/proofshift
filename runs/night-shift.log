@@ -1,0 +1,107 @@
+2026-12-22T16:03:15.380Z | prev:00000000 | hash:b6457189 | ORCHESTRATOR | START | ProofShift started (model=ollama:qwen2.5-coder:7b, mode=6.5h, scanner=local-vitest)
+2026-12-22T16:03:15.382Z | prev:b6457189 | hash:71484932 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T16:03:16.908Z | prev:71484932 | hash:6d46cf4e | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T16:03:35.176Z | prev:6d46cf4e | hash:909ada05 | ORCHESTRATOR | OMEGA_CREW | Cycle crew brief (src/plainer.ts): Target-repo hardening: Null and empty string input tests successfully implemented.
+2026-12-22T16:03:55.838Z | prev:909ada05 | hash:cd1e26ed | TIRION | TIRION_WRITE | Delegating src/plainer.ts (riskScore=2080) to headless Tirion
+2026-12-22T16:03:55.839Z | prev:cd1e26ed | hash:19616a5d | TIRION | TEST_VERIFY | Tirion attempt 1/3 for src/plainer.ts
+2026-12-22T16:04:51.185Z | prev:19616a5d | hash:c6142648 | TIRION | TEST_VERIFY | Tirion attempt 2/3 for src/plainer.ts
+2026-12-22T16:05:21.239Z | prev:c6142648 | hash:a4deaa95 | TIRION | TEST_VERIFY | Tirion attempt 3/3 for src/plainer.ts
+2026-12-22T16:05:45.512Z | prev:a4deaa95 | hash:e4a1bfa3 | TIRION | TEST_VERIFY | Skipped src/plainer.ts: SKIPPED_COMPILE_FAIL after 3 attempts: Passed=5, Failed=1 FAIL " applyValueAnnotations throws error on error": expected [Function] to throw an error
+2026-12-22T16:05:51.271Z | prev:e4a1bfa3 | hash:22dc072f | TIRION | TIRION_WRITE | Delegating src/transformer.ts (riskScore=1242) to headless Tirion
+2026-12-22T16:05:51.272Z | prev:22dc072f | hash:3bbeb43a | TIRION | TEST_VERIFY | Tirion attempt 1/3 for src/transformer.ts
+2026-12-22T16:06:40.284Z | prev:3bbeb43a | hash:208f0587 | TIRION | TEST_VERIFY | Tirion attempt 2/3 for src/transformer.ts
+2026-12-22T16:07:13.315Z | prev:208f0587 | hash:e0c52b98 | TIRION | TEST_VERIFY | Tirion attempt 3/3 for src/transformer.ts
+2026-12-22T16:07:45.916Z | prev:e0c52b98 | hash:d842da06 | TIRION | TEST_VERIFY | Skipped src/transformer.ts: SKIPPED_COMPILE_FAIL after 3 attempts: Passed=0, Failed=5 FAIL " transformValue should transform a registered class": Cannot read properties of undefined (reading 'size') FAIL " transformValue should transform a bigint": Cannot read properties of undefined (reading 'size') FAIL
+2026-12-22T16:08:13.903Z | prev:d842da06 | hash:19ce7f26 | TIRION | TIRION_WRITE | Delegating src/util.ts (riskScore=196) to headless Tirion
+2026-12-22T16:08:13.904Z | prev:19ce7f26 | hash:ed4c5bae | TIRION | TEST_VERIFY | Tirion attempt 1/3 for src/util.ts
+2026-12-22T16:09:13.692Z | prev:ed4c5bae | hash:eccadb42 | TIRION | TEST_VERIFY | Tirion attempt 2/3 for src/util.ts
+2026-12-22T16:10:04.754Z | prev:eccadb42 | hash:4b8744ed | TIRION | TEST_VERIFY | Tirion attempt 3/3 for src/util.ts
+2026-12-22T16:10:49.436Z | prev:4b8744ed | hash:df158122 | TIRION | TEST_VERIFY | Skipped src/util.ts: SKIPPED_COMPILE_FAIL after 3 attempts: Passed=11, Failed=1 FAIL " copy should shallow copy an object": expected false to be true // Object.is equality
+2026-12-22T16:11:14.784Z | prev:df158122 | hash:758f7f99 | TIRION | TIRION_WRITE | Delegating src/accessDeep.ts (riskScore=74) to headless Tirion
+2026-12-22T16:11:14.785Z | prev:758f7f99 | hash:832008ed | TIRION | TEST_VERIFY | Tirion attempt 1/3 for src/accessDeep.ts
+2026-12-22T16:12:26.844Z | prev:832008ed | hash:6131e050 | TIRION | TEST_VERIFY | Tirion attempt 2/3 for src/accessDeep.ts
+2026-12-22T16:13:34.576Z | prev:6131e050 | hash:2ed2f41a | TIRION | TEST_VERIFY | Tirion attempt 3/3 for src/accessDeep.ts
+2026-12-22T16:14:12.467Z | prev:2ed2f41a | hash:743e1d22 | TIRION | TEST_VERIFY | Skipped src/accessDeep.ts: SKIPPED_COMPILE_FAIL after 3 attempts: Passed=1, Failed=5 FAIL " getDeep retrieves value from nested Map": expected Map{} to be 'value' // Object.is equality FAIL " walkDeep returns parent and remaining path from nested Map": expected Map{} to be 'value' // Object.is equality FA
+2026-12-22T16:14:21.236Z | prev:743e1d22 | hash:0216f76e | TIRION | TIRION_WRITE | Delegating src/is.ts (riskScore=24) to headless Tirion
+2026-12-22T16:14:21.237Z | prev:0216f76e | hash:af5e08cd | TIRION | TEST_VERIFY | Tirion attempt 1/3 for src/is.ts
+2026-12-22T16:15:14.795Z | prev:af5e08cd | hash:abf99ba3 | MUTATOR | MUTATION_GATE | Running deterministic single-line mutants on src/is.ts
+2026-12-22T16:15:19.440Z | prev:abf99ba3 | hash:96394355 | MUTATOR | COMMIT | Accepted src/is.ts -> branch proofshift/harden-is (ea2b941), killed 3/3 mutants
+2026-12-22T16:15:19.449Z | prev:96394355 | hash:59e24a46 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T16:15:19.450Z | prev:59e24a46 | hash:663399f2 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T16:35:19.798Z | prev:663399f2 | hash:43d25d4b | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T16:35:21.340Z | prev:43d25d4b | hash:8811c870 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T16:35:21.349Z | prev:8811c870 | hash:6b4608be | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T16:35:21.350Z | prev:6b4608be | hash:da5f60f4 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T16:55:21.508Z | prev:da5f60f4 | hash:6a888094 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T16:55:23.067Z | prev:6a888094 | hash:334d302c | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T16:55:23.074Z | prev:334d302c | hash:5be43d51 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T16:55:23.074Z | prev:5be43d51 | hash:7f6262a3 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T17:15:23.210Z | prev:7f6262a3 | hash:e3708028 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T17:15:24.689Z | prev:e3708028 | hash:bfadfc84 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T17:15:24.699Z | prev:bfadfc84 | hash:f64c125a | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T17:15:24.700Z | prev:f64c125a | hash:8dd6b789 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T17:35:25.102Z | prev:8dd6b789 | hash:da6c0be7 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T17:35:26.584Z | prev:da6c0be7 | hash:296561ef | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T17:35:26.591Z | prev:296561ef | hash:d8c606f3 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T17:35:26.591Z | prev:d8c606f3 | hash:2ef5df7c | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T17:55:26.672Z | prev:2ef5df7c | hash:5c015a2b | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T17:55:28.220Z | prev:5c015a2b | hash:c292d8c8 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T17:55:28.227Z | prev:c292d8c8 | hash:04f2443e | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T17:55:28.228Z | prev:04f2443e | hash:e348c38f | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T18:15:28.294Z | prev:e348c38f | hash:20fa3550 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T18:15:29.824Z | prev:20fa3550 | hash:93c616e9 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T18:15:29.831Z | prev:93c616e9 | hash:182c0879 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T18:15:29.832Z | prev:182c0879 | hash:708551e2 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T18:35:29.887Z | prev:708551e2 | hash:3f56f598 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T18:35:31.370Z | prev:3f56f598 | hash:c1314ed1 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T18:35:31.378Z | prev:c1314ed1 | hash:420c8240 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T18:35:31.378Z | prev:420c8240 | hash:3d7c0148 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T18:55:31.657Z | prev:3d7c0148 | hash:66662ff2 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T18:55:33.157Z | prev:66662ff2 | hash:e6b8fc0e | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T18:55:33.165Z | prev:e6b8fc0e | hash:138a0a77 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T18:55:33.165Z | prev:138a0a77 | hash:1ce972a4 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T19:15:33.346Z | prev:1ce972a4 | hash:d6a63ae9 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T19:15:34.850Z | prev:d6a63ae9 | hash:a5315f3a | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T19:15:34.858Z | prev:a5315f3a | hash:169d6921 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T19:15:34.859Z | prev:169d6921 | hash:b1ff3e70 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T19:35:35.140Z | prev:b1ff3e70 | hash:43e09312 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T19:35:36.686Z | prev:43e09312 | hash:67fbd367 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T19:35:36.695Z | prev:67fbd367 | hash:d12b7896 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T19:35:36.695Z | prev:d12b7896 | hash:8632645b | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T19:55:37.039Z | prev:8632645b | hash:5c50e59b | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T19:55:38.518Z | prev:5c50e59b | hash:e62c0161 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T19:55:38.525Z | prev:e62c0161 | hash:e4888336 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T19:55:38.525Z | prev:e4888336 | hash:0a3b212f | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T20:15:38.705Z | prev:0a3b212f | hash:7bafca81 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T20:15:40.206Z | prev:7bafca81 | hash:2e8ef925 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T20:15:40.215Z | prev:2e8ef925 | hash:7431241b | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T20:15:40.215Z | prev:7431241b | hash:385b6fd0 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T20:35:40.402Z | prev:385b6fd0 | hash:cf49fd38 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T20:35:42.053Z | prev:cf49fd38 | hash:9f8c8a41 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T20:35:42.061Z | prev:9f8c8a41 | hash:a60c4098 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T20:35:42.061Z | prev:a60c4098 | hash:10cb23c4 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T20:55:42.066Z | prev:10cb23c4 | hash:9ff18575 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T20:55:43.744Z | prev:9ff18575 | hash:dda86754 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T20:55:43.753Z | prev:dda86754 | hash:67b53a11 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T20:55:43.753Z | prev:67b53a11 | hash:e46f7433 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T21:15:43.773Z | prev:e46f7433 | hash:5dcd786a | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T21:15:45.492Z | prev:5dcd786a | hash:95b66dd0 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T21:15:45.501Z | prev:95b66dd0 | hash:0ee0f70a | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T21:15:45.501Z | prev:0ee0f70a | hash:7b17cb66 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T21:35:45.896Z | prev:7b17cb66 | hash:135d6339 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T21:35:47.591Z | prev:135d6339 | hash:8be722b4 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T21:35:47.599Z | prev:8be722b4 | hash:27d8226d | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T21:35:47.599Z | prev:27d8226d | hash:896b37f8 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T21:55:47.718Z | prev:896b37f8 | hash:3624f690 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T21:55:49.413Z | prev:3624f690 | hash:0aa5772e | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T21:55:49.421Z | prev:0aa5772e | hash:58266c35 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T21:55:49.422Z | prev:58266c35 | hash:9c18f5f4 | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1200s before next SonarQube poll
+2026-12-22T22:15:49.607Z | prev:9c18f5f4 | hash:7a259472 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T22:15:51.230Z | prev:7a259472 | hash:0e46573b | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T22:15:51.240Z | prev:0e46573b | hash:1bb321d4 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T22:15:51.240Z | prev:1bb321d4 | hash:64b34bda | ORCHESTRATOR | SLEEP | Cycle complete; sleeping 1044s before next SonarQube poll
+2026-12-22T22:33:15.803Z | prev:64b34bda | hash:f5f03590 | SCANNER | SCAN | Scanning target repository risk profile
+2026-12-22T22:33:17.383Z | prev:f5f03590 | hash:b66e6e20 | SCANNER | SCAN | Baseline coverage=96.35%, gate=OK, rankedTargets=5, hotspots=0
+2026-12-22T22:33:17.390Z | prev:b66e6e20 | hash:3532cbef | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T22:33:17.402Z | prev:3532cbef | hash:1372ac39 | REPORTER | REPORT | Generated morning reports (morning-report.md, morning-report.html) / chain=VALID
+2026-12-22T22:33:17.402Z | prev:1372ac39 | hash:5f17464c | ORCHESTRATOR | DONE | Night Shift run completed cleanly.

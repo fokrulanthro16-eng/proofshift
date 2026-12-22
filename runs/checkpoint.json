@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "runId": "ps-19b9ef78",
+  "status": "completed",
+  "startedAt": "2026-12-22T16:03:15.307Z",
+  "updatedAt": "2026-12-22T22:33:17.391Z",
+  "targetRepoPath": "C:\\Users\\Intelliyash\\.gemini\\antigravity\\scratch\\proofshift\\target-repo",
+  "baseBranch": "main",
+  "restartCount": 0,
+  "restartEvents": [],
+  "baselineCoverage": 96.35,
+  "currentCoverage": 96.35,
+  "qualityGateStatus": "OK",
+  "hotspots": [],
+  "queue": [
+    {
+      "filePath": "src/plainer.ts",
+      "componentKey": "fokrulanthro16-eng_proofshift:src/plainer.ts",
+      "coverage": 94.54,
+      "uncoveredLines": 26,
+      "complexity": 80,
+      "riskScore": 2080,
+      "source": "local-vitest"
+    },
+    {
+      "filePath": "src/transformer.ts",
+      "componentKey": "fokrulanthro16-eng_proofshift:src/transformer.ts",
+      "coverage": 95.37,
+      "uncoveredLines": 23,
+      "complexity": 54,
+      "riskScore": 1242,
+      "source": "local-vitest"
+    },
+    {
+      "filePath": "src/util.ts",
+      "componentKey": "fokrulanthro16-eng_proofshift:src/util.ts",
+      "coverage": 79.41,
+      "uncoveredLines": 14,
+      "complexity": 14,
+      "riskScore": 196,
+      "source": "local-vitest"
+    },
+    {
+      "filePath": "src/accessDeep.ts",
+      "componentKey": "fokrulanthro16-eng_proofshift:src/accessDeep.ts",
+      "coverage": 98.85,
+      "uncoveredLines": 2,
+      "complexity": 37,
+      "riskScore": 74,
+      "source": "local-vitest"
+    },
+    {
+      "filePath": "src/is.ts",
+      "componentKey": "fokrulanthro16-eng_proofshift:src/is.ts",
+      "coverage": 99.06,
+      "uncoveredLines": 1,
+      "complexity": 24,
+      "riskScore": 24,
+      "source": "local-vitest"
+    }
+  ],
+  "completedFiles": [
+    "src/plainer.ts",
+    "src/transformer.ts",
+    "src/util.ts",
+    "src/accessDeep.ts",
+    "src/is.ts"
+  ],
+  "activeFile": null,
+  "activeStep": "REPORT",
+  "results": [
+    {
+      "filePath": "src/plainer.ts",
+      "outcome": "SKIPPED_COMPILE_FAIL",
+      "testsAdded": 0,
+      "mutantsTested": 0,
+      "mutantsKilled": 0,
+      "reason": "SKIPPED_COMPILE_FAIL after 3 attempts: Passed=5, Failed=1\nFAIL \" applyValueAnnotations throws error on error\": expected [Function] to throw an error",
+      "retriesUsed": 2,
+      "timestamp": "2026-12-22T16:05:45.512Z"
+    },
+    {
+      "filePath": "src/transformer.ts",
+      "outcome": "SKIPPED_COMPILE_FAIL",
+      "testsAdded": 0,
+      "mutantsTested": 0,
+      "mutantsKilled": 0,
+      "reason": "SKIPPED_COMPILE_FAIL after 3 attempts: Passed=0, Failed=5\nFAIL \" transformValue should transform a registered class\": Cannot read properties of undefined (reading 'size')\nFAIL \" transformValue should transform a bigint\": Cannot read properties of undefined (reading 'size')\nFAIL ",
+      "retriesUsed": 2,
+      "timestamp": "2026-12-22T16:07:45.916Z"
+    },
+    {
+      "filePath": "src/util.ts",
+      "outcome": "SKIPPED_COMPILE_FAIL",
+      "testsAdded": 0,
+      "mutantsTested": 0,
+      "mutantsKilled": 0,
+      "reason": "SKIPPED_COMPILE_FAIL after 3 attempts: Passed=11, Failed=1\nFAIL \" copy should shallow copy an object\": expected false to be true // Object.is equality",
+      "retriesUsed": 2,
+      "timestamp": "2026-12-22T16:10:49.437Z"
+    },
+    {
+      "filePath": "src/accessDeep.ts",
+      "outcome": "SKIPPED_COMPILE_FAIL",
+      "testsAdded": 0,
+      "mutantsTested": 0,
+      "mutantsKilled": 0,
+      "reason": "SKIPPED_COMPILE_FAIL after 3 attempts: Passed=1, Failed=5\nFAIL \" getDeep retrieves value from nested Map\": expected Map{} to be 'value' // Object.is equality\nFAIL \" walkDeep returns parent and remaining path from nested Map\": expected Map{} to be 'value' // Object.is equality\nFA",
+      "retriesUsed": 2,
+      "timestamp": "2026-12-22T16:14:12.467Z"
+    },
+    {
+      "filePath": "src/is.ts",
+      "outcome": "FIXED",
+      "branchName": "proofshift/harden-is",
+      "testFilePath": "src/is.proofshift.test.ts",
+      "testsAdded": 1,
+      "mutantsTested": 3,
+      "mutantsKilled": 3,
+      "caughtMutantDiff": "line 2: === -> !== (typeof payload === 'undefined'; -> typeof payload !== 'undefined';)",
+      "diffStats": "1 file changed, 80 insertions(+)",
+      "reason": "MUTANT_KILLED (3/3 mutants killed)",
+      "retriesUsed": 0,
+      "timestamp": "2026-12-22T16:15:19.441Z"
+    }
+  ],
+  "finishedAt": "2026-12-22T22:33:17.391Z"
+}

@@ -11,6 +11,10 @@ coverage/
 # Target repository & runtime proof artifacts
 target-repo/
 target-repo/node_modules/
-runs/
+runs/*
+!runs/morning-report.md
+!runs/morning-report.html
+!runs/checkpoint.json
 runs/demo-archive/
 *.log
+!runs/night-shift.log
