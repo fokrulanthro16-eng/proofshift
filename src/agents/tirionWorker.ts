@@ -241,11 +241,13 @@ function buildCompactSourceContext(
 
 function extractExportedSymbols(sourceContent: string): string[] {
   const names = new Set<string>();
-  const regex = /^\s*export\s+(?:async\s+)?(?:function|class|const|let)\s+([A-Za-z_][A-Za-z0-9_]*)/gm;
-  let match: RegExpExecArray | null = regex.exec(sourceContent);
-  while (match !== null) {
-    names.add(match[1]);
-    match = regex.exec(sourceContent);
+  const exportPattern = /^export\s+(?:async\s+)?(?:function|class|const|let)\s+([A-Za-z_][A-Za-z0-9_]*)/;
+  for (const line of sourceContent.split(/\r?\n/)) {
+    const trimmed = line.trimStart();
+    const match = exportPattern.exec(trimmed);
+    if (match) {
+      names.add(match[1]);
+    }
   }
   return Array.from(names);
 }

@@ -429,10 +429,18 @@ export function buildHardenedBranchName(sourceRelPath: string): string {
     .replaceAll("\\", "/")
     .replace(/\.tsx?$/i, "")
     .replace(/^src\//i, "");
-  const slug = withoutExt
+  const rawSlug = withoutExt
     .toLowerCase()
-    .replaceAll(/[^a-z0-9]+/g, "-")
-    .replaceAll(/^-+|-+$/g, "");
+    .replaceAll(/[^a-z0-9]+/g, "-");
+  let start = 0;
+  let end = rawSlug.length;
+  while (start < end && rawSlug[start] === "-") {
+    start += 1;
+  }
+  while (end > start && rawSlug[end - 1] === "-") {
+    end -= 1;
+  }
+  const slug = rawSlug.slice(start, end);
   return `proofshift/harden-${slug || "module"}`;
 }
 

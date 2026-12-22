@@ -12,4 +12,5 @@ coverage/
 target-repo/
 target-repo/node_modules/
 runs/
+runs/demo-archive/
 *.log
